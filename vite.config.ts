@@ -19,5 +19,6 @@ export default defineConfig({
 			adapter: adapter()
 		})
 	],
+	server: { allowedHosts: true },
 	devtools: { apply: 'serve', clientAuth: true }
 });
