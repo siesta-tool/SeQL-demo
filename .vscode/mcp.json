@@ -1,0 +1,11 @@
+{
+	"servers": {
+		"svelte": {
+			"command": "npx",
+			"args": [
+				"--yes",
+				"@sveltejs/mcp"
+			]
+		}
+	}
+}
