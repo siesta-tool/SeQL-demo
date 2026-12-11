@@ -118,9 +118,11 @@
 				<span class="brand-mark">{@render icon('account_tree')}</span>
 				<span>SeQL<span class="brand-number">101</span></span>
 			</a>
-			<a class="reference" href="/spec/seql.pdf" target="_blank" rel="noreferrer">
-				{@render icon('menu_book')} Language spec {@render icon('north_east')}
-			</a>
+			{#if import.meta.env.LANGUAGE_SPEC_URL}
+				<a class="reference" href={import.meta.env.LANGUAGE_SPEC_URL} target="_blank" rel="noreferrer">
+					{@render icon('menu_book')} Language spec {@render icon('north_east')}
+				</a>
+			{/if}
 		</div>
 	</header>
 
